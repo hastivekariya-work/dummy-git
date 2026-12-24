@@ -1,5 +1,12 @@
-body{
+body , h1{
     background: #2b0450;
     color: aliceblue;
     font-size:9vw;
+    margin: 0;
+}
+img{
+    width: 50vw;
+    border: 5px solid #2f8144;
+    border-radius: 20px;
+    margin: 20px;
 }
